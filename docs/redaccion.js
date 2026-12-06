@@ -196,7 +196,7 @@ for(const k of ORDEN){const a=AG[k],div=document.createElement('div');div.classN
  const p=P(a.desk[0]+a.desk[2]/2+.35,a.desk[1]+a.desk[3]+.05,6);
  div.innerHTML=(k==='TOM'?'Tom · Editor jefe':k==='A6'?'A6 · Editor adjunto':`${a.n} ${a.rol}`)+(k==='A6'?'<small id="colaN">Cola: –</small>':'');
  pos(p[0],p[1]+4,div);etq.appendChild(div);}
-(function(){const p=P(7.4,0,28);const d=document.createElement('div');d.className='sala-tit';d.textContent='Sitio · Portada';pos(p[0],p[1],d);etq.appendChild(d);})();
+(function(){const p=P(7.4,0,6);const d=document.createElement('div');d.className='sala-tit';d.textContent='Sitio · Portada';pos(p[0],p[1],d);etq.appendChild(d);})();
 function escalar(){$('sala').style.setProperty('--u',($('sala').clientWidth/100).toFixed(2)+'px')}
 escalar();window.addEventListener('resize',escalar);if(window.ResizeObserver)new ResizeObserver(escalar).observe($('sala'));
 /* ---------- datos ---------- */
