@@ -1,8 +1,8 @@
 {
- "generado": "2026-12-07T16:01-03:00",
+ "generado": "2026-12-07T16:59-03:00",
  "ventana_horas": 48,
  "periodo": {
-  "desde": "2026-12-05T16:48-03:00",
+  "desde": "2026-12-05T17:00-03:00",
   "hasta": "2026-12-07T08:01-03:00"
  },
  "agentes": {
@@ -38,110 +38,11 @@
    "entregadas": 76,
    "aprobadas": 35,
    "devueltas": 4,
-   "subidas": 116,
-   "intercambios": 146
+   "subidas": 97,
+   "intercambios": 135
   }
  },
  "intercambios": [
-  {
-   "id": "78daf676",
-   "hora": "2026-12-05T16:48-03:00",
-   "origen": "TOM",
-   "destino": "WEB",
-   "tipo": "subida",
-   "notas": 19,
-   "resumen": "Sube al buzón de publicación: 19 notas Israel, Líbano, Irán, Arabia Saudita, Reino Unido, EEUU y Brasil."
-  },
-  {
-   "id": "293596b9",
-   "hora": "2026-12-05T16:58-03:00",
-   "origen": "TOM",
-   "destino": "A2",
-   "tipo": "encargo",
-   "notas": 26,
-   "resumen": "Sube la meta a 5 notas por sección: encarga 26 notas más, 2 por país de América Latina."
-  },
-  {
-   "id": "da5ae6d1",
-   "hora": "2026-12-05T16:58-03:00",
-   "origen": "TOM",
-   "destino": "A3",
-   "tipo": "encargo",
-   "notas": 2,
-   "resumen": "Encarga 2 notas más de Estados Unidos para llegar a cinco."
-  },
-  {
-   "id": "f43499b5",
-   "hora": "2026-12-05T16:58-03:00",
-   "origen": "TOM",
-   "destino": "A4",
-   "tipo": "encargo",
-   "notas": 3,
-   "resumen": "Encarga 3 notas: 2 de Reino Unido y 1 de España."
-  },
-  {
-   "id": "49beb415",
-   "hora": "2026-12-05T16:58-03:00",
-   "origen": "TOM",
-   "destino": "A5",
-   "tipo": "encargo",
-   "notas": 10,
-   "resumen": "Encarga 10 notas: 2 de Israel, Irán, Líbano, Siria y Arabia Saudita."
-  },
-  {
-   "id": "c62bc950",
-   "hora": "2026-12-05T16:58-03:00",
-   "origen": "TOM",
-   "destino": "A6",
-   "tipo": "aviso",
-   "notas": 41,
-   "resumen": "Avisa de 41 notas más y define quién revisa cuáles."
-  },
-  {
-   "id": "0b8e9cbe",
-   "hora": "2026-12-05T16:59-03:00",
-   "origen": "A6",
-   "destino": "A2",
-   "tipo": "aviso",
-   "notas": 0,
-   "resumen": "Le avisa que Tom aprobó las 3 notas de Brasil y le pide dos actualizaciones."
-  },
-  {
-   "id": "8043bc64",
-   "hora": "2026-12-05T16:59-03:00",
-   "origen": "TOM",
-   "destino": "A2",
-   "tipo": "encargo",
-   "notas": 3,
-   "resumen": "Encarga previas de las elecciones de Haití, Guatemala y Argentina."
-  },
-  {
-   "id": "8288b2b3",
-   "hora": "2026-12-05T16:59-03:00",
-   "origen": "TOM",
-   "destino": "A3",
-   "tipo": "encargo",
-   "notas": 1,
-   "resumen": "Encarga la previa de las presidenciales de Estados Unidos de 2028."
-  },
-  {
-   "id": "ca4a8d0b",
-   "hora": "2026-12-05T16:59-03:00",
-   "origen": "TOM",
-   "destino": "A4",
-   "tipo": "encargo",
-   "notas": 3,
-   "resumen": "Encarga las previas de Serbia, Alemania y Francia; Serbia primero."
-  },
-  {
-   "id": "9779d74a",
-   "hora": "2026-12-05T16:59-03:00",
-   "origen": "TOM",
-   "destino": "A5",
-   "tipo": "encargo",
-   "notas": 3,
-   "resumen": "Encarga las previas de Nigeria, Kirguistán y Kenia."
-  },
   {
    "id": "6cc43281",
    "hora": "2026-12-05T17:00-03:00",
