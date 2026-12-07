@@ -1,8 +1,8 @@
 {
- "generado": "2026-12-07T13:05-03:00",
+ "generado": "2026-12-07T14:03-03:00",
  "ventana_horas": 48,
  "periodo": {
-  "desde": "2026-12-05T13:48-03:00",
+  "desde": "2026-12-05T14:05-03:00",
   "hasta": "2026-12-07T08:01-03:00"
  },
  "agentes": {
@@ -35,95 +35,14 @@
    "intercambios": 3
   },
   "48": {
-   "entregadas": 102,
+   "entregadas": 95,
    "aprobadas": 54,
    "devueltas": 11,
    "subidas": 123,
-   "intercambios": 192
+   "intercambios": 183
   }
  },
  "intercambios": [
-  {
-   "id": "cddb166b",
-   "hora": "2026-12-05T13:48-03:00",
-   "origen": "TOM",
-   "destino": "A2",
-   "tipo": "encargo",
-   "notas": 0,
-   "resumen": "Encarga la tanda de notas de la sección Argentina y pide que le avise cuáles son sensibles."
-  },
-  {
-   "id": "537f4a08",
-   "hora": "2026-12-05T13:53-03:00",
-   "origen": "TOM",
-   "destino": "A4",
-   "tipo": "encargo",
-   "notas": 0,
-   "resumen": "Pide actualizar la nota sobre cómo quedó el Congreso en España con el escrutinio general del 4 al 7/12."
-  },
-  {
-   "id": "852e7de6",
-   "hora": "2026-12-05T14:00-03:00",
-   "origen": "A2",
-   "destino": "A6",
-   "tipo": "entrega",
-   "notas": 5,
-   "resumen": "Entrega 5 notas de la sección Argentina."
-  },
-  {
-   "id": "e289d8f2",
-   "hora": "2026-12-05T14:01-03:00",
-   "origen": "A2",
-   "destino": "TOM",
-   "tipo": "aviso",
-   "notas": 0,
-   "resumen": "Avisa que ya entregó las 5 y marca la sensible: un video hecho con IA que comparte Milei."
-  },
-  {
-   "id": "4fa8f686",
-   "hora": "2026-12-05T14:01-03:00",
-   "origen": "A4",
-   "destino": "TOM",
-   "tipo": "aviso",
-   "notas": 0,
-   "resumen": "Avisa que las dos están con A6; el escrutinio general no terminó."
-  },
-  {
-   "id": "b69ad671",
-   "hora": "2026-12-05T14:02-03:00",
-   "origen": "A4",
-   "destino": "A6",
-   "tipo": "entrega",
-   "notas": 2,
-   "resumen": "Entrega dos actualizaciones del 29-N: el recuento de la noche electoral y el Congreso tras las elecciones."
-  },
-  {
-   "id": "54942d8e",
-   "hora": "2026-12-05T14:03-03:00",
-   "origen": "A6",
-   "destino": "TOM",
-   "tipo": "pedido",
-   "notas": 0,
-   "resumen": "Carga en amarillo, 7 notas en revisión. Pregunta si Tom le da una mano."
-  },
-  {
-   "id": "90c2cfe3",
-   "hora": "2026-12-05T14:03-03:00",
-   "origen": "TOM",
-   "destino": "A6",
-   "tipo": "instruccion",
-   "notas": 0,
-   "resumen": "Pide bajadas de hasta 50 palabras y que le pase solo las aprobadas, en Word."
-  },
-  {
-   "id": "3693410d",
-   "hora": "2026-12-05T14:03-03:00",
-   "origen": "A6",
-   "destino": "TOM",
-   "tipo": "aviso",
-   "notas": 0,
-   "resumen": "Saca de su cola la nota del video con IA de Milei; la revisa Tom."
-  },
   {
    "id": "6f4692d8",
    "hora": "2026-12-05T14:05-03:00",
