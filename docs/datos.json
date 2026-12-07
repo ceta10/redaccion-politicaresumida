@@ -1,9 +1,9 @@
 {
- "generado": "2026-12-07T07:59-03:00",
+ "generado": "2026-12-07T08:57-03:00",
  "ventana_horas": 48,
  "periodo": {
   "desde": "2026-12-05T13:48-03:00",
-  "hasta": "2026-12-06T17:48-03:00"
+  "hasta": "2026-12-07T08:01-03:00"
  },
  "agentes": {
   "TOM": "Tom · Editor jefe",
@@ -31,15 +31,15 @@
    "entregadas": 0,
    "aprobadas": 0,
    "devueltas": 0,
-   "subidas": 5,
-   "intercambios": 2
+   "subidas": 6,
+   "intercambios": 3
   },
   "48": {
    "entregadas": 102,
    "aprobadas": 54,
    "devueltas": 11,
-   "subidas": 122,
-   "intercambios": 191
+   "subidas": 123,
+   "intercambios": 192
   }
  },
  "intercambios": [
@@ -1761,6 +1761,15 @@
    "tipo": "subida",
    "notas": 1,
    "resumen": "Sube al buzón de publicación: Subir la nota de agenda del gobierno anunciado por Eisenkot."
+  },
+  {
+   "id": "75bb1cad",
+   "hora": "2026-12-07T08:01-03:00",
+   "origen": "TOM",
+   "destino": "WEB",
+   "tipo": "subida",
+   "notas": 1,
+   "resumen": "Sube al buzón de publicación: Subir la previa de las presidenciales de Serbia."
   }
  ]
 }
