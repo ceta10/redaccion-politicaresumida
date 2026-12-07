@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-06T21:01-03:00",
+ "generado": "2026-12-06T22:01-03:00",
  "ventana_horas": 48,
  "periodo": {
   "desde": "2026-12-05T13:48-03:00",
@@ -28,11 +28,11 @@
  },
  "contadores": {
   "24": {
-   "entregadas": 11,
-   "aprobadas": 6,
+   "entregadas": 0,
+   "aprobadas": 0,
    "devueltas": 0,
-   "subidas": 18,
-   "intercambios": 37
+   "subidas": 11,
+   "intercambios": 15
   },
   "48": {
    "entregadas": 102,
