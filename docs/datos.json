@@ -1,8 +1,8 @@
 {
- "generado": "2026-12-07T18:58-03:00",
+ "generado": "2026-12-07T20:01-03:00",
  "ventana_horas": 48,
  "periodo": {
-  "desde": "2026-12-05T18:58-03:00",
+  "desde": "2026-12-05T21:42-03:00",
   "hasta": "2026-12-07T08:01-03:00"
  },
  "agentes": {
@@ -35,212 +35,14 @@
    "intercambios": 1
   },
   "48": {
-   "entregadas": 29,
+   "entregadas": 11,
    "aprobadas": 6,
    "devueltas": 0,
-   "subidas": 41,
-   "intercambios": 59
+   "subidas": 19,
+   "intercambios": 38
   }
  },
  "intercambios": [
-  {
-   "id": "82724366",
-   "hora": "2026-12-05T18:58-03:00",
-   "origen": "TOM",
-   "destino": "WEB",
-   "tipo": "subida",
-   "notas": 2,
-   "resumen": "Sube al buzón de publicación: Brasil, proyecto de plataformas digitales y caso Master en el Supremo."
-  },
-  {
-   "id": "1c1ec0ea",
-   "hora": "2026-12-05T19:01-03:00",
-   "origen": "TOM",
-   "destino": "WEB",
-   "tipo": "subida",
-   "notas": 2,
-   "resumen": "Sube al buzón de publicación: Chile, agenda de seguridad en el Senado y consulado venezolano."
-  },
-  {
-   "id": "c4e4e5a0",
-   "hora": "2026-12-05T19:02-03:00",
-   "origen": "A2",
-   "destino": "TOM",
-   "tipo": "entrega",
-   "notas": 2,
-   "resumen": "Entrega directo a Tom las extras de Colombia, entre ellas el rescate cafetero."
-  },
-  {
-   "id": "94ac95cd",
-   "hora": "2026-12-05T19:06-03:00",
-   "origen": "TOM",
-   "destino": "WEB",
-   "tipo": "subida",
-   "notas": 2,
-   "resumen": "Sube al buzón de publicación: Colombia, paquete cafetero y escudo antidrones."
-  },
-  {
-   "id": "92b47374",
-   "hora": "2026-12-05T19:08-03:00",
-   "origen": "A2",
-   "destino": "TOM",
-   "tipo": "entrega",
-   "notas": 2,
-   "resumen": "Entrega directo a Tom las extras de Cuba, entre ellas los apagones."
-  },
-  {
-   "id": "3c4c12aa",
-   "hora": "2026-12-05T19:10-03:00",
-   "origen": "TOM",
-   "destino": "WEB",
-   "tipo": "subida",
-   "notas": 2,
-   "resumen": "Sube al buzón de publicación: Cuba, apagones y decreto de tarifas comunales."
-  },
-  {
-   "id": "c3429ecf",
-   "hora": "2026-12-05T19:13-03:00",
-   "origen": "A2",
-   "destino": "TOM",
-   "tipo": "entrega",
-   "notas": 2,
-   "resumen": "Entrega directo a Tom las extras de Ecuador, entre ellas el traslado de presos."
-  },
-  {
-   "id": "3b86c9e6",
-   "hora": "2026-12-05T19:16-03:00",
-   "origen": "TOM",
-   "destino": "WEB",
-   "tipo": "subida",
-   "notas": 2,
-   "resumen": "Sube al buzón de publicación: Ecuador, traslados carcelarios y rebaja del diésel."
-  },
-  {
-   "id": "4c10f14a",
-   "hora": "2026-12-05T19:19-03:00",
-   "origen": "A2",
-   "destino": "TOM",
-   "tipo": "entrega",
-   "notas": 2,
-   "resumen": "Entrega directo a Tom las extras de El Salvador."
-  },
-  {
-   "id": "4458aa9f",
-   "hora": "2026-12-05T19:24-03:00",
-   "origen": "A2",
-   "destino": "TOM",
-   "tipo": "entrega",
-   "notas": 2,
-   "resumen": "Entrega directo a Tom las extras de Guatemala, entre ellas los ataques a discotecas."
-  },
-  {
-   "id": "c3e1ce13",
-   "hora": "2026-12-05T19:25-03:00",
-   "origen": "TOM",
-   "destino": "WEB",
-   "tipo": "subida",
-   "notas": 2,
-   "resumen": "Sube al buzón de publicación: El Salvador, desembarco en Haití y crecimiento con pobreza."
-  },
-  {
-   "id": "4f3967e0",
-   "hora": "2026-12-05T19:27-03:00",
-   "origen": "A2",
-   "destino": "TOM",
-   "tipo": "entrega",
-   "notas": 2,
-   "resumen": "Entrega directo a Tom las extras de México, entre ellas el pacto arancelario en el G20."
-  },
-  {
-   "id": "8f29ac7f",
-   "hora": "2026-12-05T19:29-03:00",
-   "origen": "TOM",
-   "destino": "WEB",
-   "tipo": "subida",
-   "notas": 2,
-   "resumen": "Sube al buzón de publicación: Guatemala, ataques a discotecas y 30 años de los Acuerdos de Paz."
-  },
-  {
-   "id": "b29eb07b",
-   "hora": "2026-12-05T19:32-03:00",
-   "origen": "TOM",
-   "destino": "WEB",
-   "tipo": "subida",
-   "notas": 2,
-   "resumen": "Sube al buzón de publicación: México, pacto arancelario en el G20 y reforma de seguros médicos."
-  },
-  {
-   "id": "5c84aba1",
-   "hora": "2026-12-05T19:34-03:00",
-   "origen": "A2",
-   "destino": "TOM",
-   "tipo": "entrega",
-   "notas": 2,
-   "resumen": "Entrega directo a Tom las extras de Paraguay, entre ellas la tarifa de Itaipú."
-  },
-  {
-   "id": "8084e147",
-   "hora": "2026-12-05T19:37-03:00",
-   "origen": "TOM",
-   "destino": "WEB",
-   "tipo": "subida",
-   "notas": 2,
-   "resumen": "Sube al buzón de publicación: Paraguay, tarifa de Itaipú y faltantes oncológicos en el IPS."
-  },
-  {
-   "id": "fab6c35f",
-   "hora": "2026-12-05T19:38-03:00",
-   "origen": "A2",
-   "destino": "TOM",
-   "tipo": "entrega",
-   "notas": 2,
-   "resumen": "Entrega directo a Tom las extras de Perú, entre ellas la segunda vuelta regional."
-  },
-  {
-   "id": "f7b113f8",
-   "hora": "2026-12-05T19:40-03:00",
-   "origen": "TOM",
-   "destino": "WEB",
-   "tipo": "subida",
-   "notas": 1,
-   "resumen": "Sube al buzón de publicación: Perú, segunda vuelta regional del 6 de diciembre."
-  },
-  {
-   "id": "0db992d4",
-   "hora": "2026-12-05T19:42-03:00",
-   "origen": "TOM",
-   "destino": "WEB",
-   "tipo": "subida",
-   "notas": 1,
-   "resumen": "Sube al buzón de publicación: Perú, interpelación a Shinno por Cálidda y Aruntani."
-  },
-  {
-   "id": "d5caae1e",
-   "hora": "2026-12-05T19:45-03:00",
-   "origen": "A2",
-   "destino": "TOM",
-   "tipo": "entrega",
-   "notas": 2,
-   "resumen": "Entrega directo a Tom las últimas extras, de Venezuela: cierra el encargo 39 a 64."
-  },
-  {
-   "id": "d900c97b",
-   "hora": "2026-12-05T19:45-03:00",
-   "origen": "TOM",
-   "destino": "WEB",
-   "tipo": "subida",
-   "notas": 2,
-   "resumen": "Sube al buzón de publicación: Uruguay, ley de Competitividad y lista estatal para estadios."
-  },
-  {
-   "id": "0d031b88",
-   "hora": "2026-12-05T19:48-03:00",
-   "origen": "TOM",
-   "destino": "WEB",
-   "tipo": "subida",
-   "notas": 2,
-   "resumen": "Sube al buzón de publicación: Venezuela, cuenta de custodia petrolera e inmunidad de Maduro."
-  },
   {
    "id": "4776a45e",
    "hora": "2026-12-05T21:42-03:00",
