@@ -1,8 +1,8 @@
 {
- "generado": "2026-12-07T21:58-03:00",
+ "generado": "2026-12-08T08:02-03:00",
  "ventana_horas": 48,
  "periodo": {
-  "desde": "2026-12-05T21:59-03:00",
+  "desde": "2026-12-06T17:47-03:00",
   "hasta": "2026-12-07T08:01-03:00"
  },
  "agentes": {
@@ -31,162 +31,18 @@
    "entregadas": 0,
    "aprobadas": 0,
    "devueltas": 0,
-   "subidas": 1,
-   "intercambios": 1
+   "subidas": 0,
+   "intercambios": 0
   },
   "48": {
    "entregadas": 0,
-   "aprobadas": 2,
+   "aprobadas": 0,
    "devueltas": 0,
-   "subidas": 17,
-   "intercambios": 19
+   "subidas": 6,
+   "intercambios": 3
   }
  },
  "intercambios": [
-  {
-   "id": "07f730cc",
-   "hora": "2026-12-05T21:59-03:00",
-   "origen": "A6",
-   "destino": "TOM",
-   "tipo": "aprobacion",
-   "notas": 2,
-   "resumen": "Líbano 4 y 5, aprobadas con observaciones: retiro de la FINUL y ley de brecha financiera con el FMI."
-  },
-  {
-   "id": "545c703b",
-   "hora": "2026-12-05T22:01-03:00",
-   "origen": "TOM",
-   "destino": "WEB",
-   "tipo": "subida",
-   "notas": 3,
-   "resumen": "Sube al buzón de publicación: Nigeria, Kirguistán y Kenia."
-  },
-  {
-   "id": "95c3e49b",
-   "hora": "2026-12-05T22:01-03:00",
-   "origen": "TOM",
-   "destino": "WEB",
-   "tipo": "subida",
-   "notas": 2,
-   "resumen": "Sube al buzón de publicación: juicio a Netanyahu y partidos árabes."
-  },
-  {
-   "id": "3ad295a5",
-   "hora": "2026-12-05T22:02-03:00",
-   "origen": "TOM",
-   "destino": "WEB",
-   "tipo": "subida",
-   "notas": 2,
-   "resumen": "Sube al buzón de publicación: Irán, recuento de ejecuciones 2026 y guía del poder."
-  },
-  {
-   "id": "0a27d1fe",
-   "hora": "2026-12-05T22:03-03:00",
-   "origen": "TOM",
-   "destino": "WEB",
-   "tipo": "subida",
-   "notas": 2,
-   "resumen": "Sube al buzón de publicación: Arabia Saudita 4-5 (OPEP+ cuotas 2027; Emiratos y Sudán), fotos reales con licencia libre."
-  },
-  {
-   "id": "090a637e",
-   "hora": "2026-12-05T22:05-03:00",
-   "origen": "TOM",
-   "destino": "WEB",
-   "tipo": "subida",
-   "notas": 2,
-   "resumen": "Sube al buzón de publicación: Líbano, retiro de la FINUL y ley de la brecha financiera con el FMI."
-  },
-  {
-   "id": "6cd97d8f",
-   "hora": "2026-12-05T22:05-03:00",
-   "origen": "TOM",
-   "destino": "WEB",
-   "tipo": "republicacion",
-   "notas": 0,
-   "resumen": "Reemplaza ilustraciones de IA por fotos reales con licencia libre."
-  },
-  {
-   "id": "604b7199",
-   "hora": "2026-12-05T23:46-03:00",
-   "origen": "TOM",
-   "destino": "WEB",
-   "tipo": "republicacion",
-   "notas": 0,
-   "resumen": "Republica 3 notas (resto del mundo) con fotos reales y orden de portada."
-  },
-  {
-   "id": "d7a33443",
-   "hora": "2026-12-05T23:49-03:00",
-   "origen": "TOM",
-   "destino": "WEB",
-   "tipo": "republicacion",
-   "notas": 0,
-   "resumen": "Republica 4 notas (Medio Oriente) con fotos reales y orden de portada."
-  },
-  {
-   "id": "66981c0c",
-   "hora": "2026-12-05T23:52-03:00",
-   "origen": "TOM",
-   "destino": "WEB",
-   "tipo": "republicacion",
-   "notas": 0,
-   "resumen": "Republica 3 notas (resto de Europa) con fotos reales y orden de portada."
-  },
-  {
-   "id": "2e0f7db5",
-   "hora": "2026-12-06T00:06-03:00",
-   "origen": "TOM",
-   "destino": "WEB",
-   "tipo": "republicacion",
-   "notas": 0,
-   "resumen": "Republica 52 notas (resto de América Latina) con fotos reales y orden de portada."
-  },
-  {
-   "id": "426d3c2b",
-   "hora": "2026-12-06T00:09-03:00",
-   "origen": "TOM",
-   "destino": "WEB",
-   "tipo": "republicacion",
-   "notas": 0,
-   "resumen": "Republica 1 nota (Israel) con fotos reales y orden de portada."
-  },
-  {
-   "id": "89c19646",
-   "hora": "2026-12-06T00:26-03:00",
-   "origen": "TOM",
-   "destino": "WEB",
-   "tipo": "republicacion",
-   "notas": 0,
-   "resumen": "Republica 5 notas (Perú) con fotos reales y orden de portada."
-  },
-  {
-   "id": "a5391f31",
-   "hora": "2026-12-06T00:30-03:00",
-   "origen": "TOM",
-   "destino": "WEB",
-   "tipo": "republicacion",
-   "notas": 0,
-   "resumen": "Republica 2 notas (España) con fotos reales y orden de portada."
-  },
-  {
-   "id": "0bfdf2d6",
-   "hora": "2026-12-06T00:33-03:00",
-   "origen": "TOM",
-   "destino": "WEB",
-   "tipo": "republicacion",
-   "notas": 0,
-   "resumen": "Republica 1 nota (Argentina) con fotos reales y orden de portada."
-  },
-  {
-   "id": "89886fd3",
-   "hora": "2026-12-06T00:43-03:00",
-   "origen": "TOM",
-   "destino": "WEB",
-   "tipo": "republicacion",
-   "notas": 0,
-   "resumen": "Republica 1 nota (Estados Unidos) con fotos reales y orden de portada."
-  },
   {
    "id": "9322c823",
    "hora": "2026-12-06T17:47-03:00",
