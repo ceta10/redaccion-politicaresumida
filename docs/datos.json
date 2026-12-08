@@ -1,8 +1,8 @@
 {
- "generado": "2026-12-07T20:57-03:00",
+ "generado": "2026-12-07T21:58-03:00",
  "ventana_horas": 48,
  "periodo": {
-  "desde": "2026-12-05T21:42-03:00",
+  "desde": "2026-12-05T21:59-03:00",
   "hasta": "2026-12-07T08:01-03:00"
  },
  "agentes": {
@@ -35,185 +35,14 @@
    "intercambios": 1
   },
   "48": {
-   "entregadas": 11,
-   "aprobadas": 6,
+   "entregadas": 0,
+   "aprobadas": 2,
    "devueltas": 0,
-   "subidas": 19,
-   "intercambios": 38
+   "subidas": 17,
+   "intercambios": 19
   }
  },
  "intercambios": [
-  {
-   "id": "4776a45e",
-   "hora": "2026-12-05T21:42-03:00",
-   "origen": "TOM",
-   "destino": "A6",
-   "tipo": "instruccion",
-   "notas": 0,
-   "resumen": "Comunica la regla nueva: no más imágenes de IA; cada nota lleva una foto real con licencia libre."
-  },
-  {
-   "id": "08fed328",
-   "hora": "2026-12-05T21:42-03:00",
-   "origen": "TOM",
-   "destino": "A5",
-   "tipo": "instruccion",
-   "notas": 0,
-   "resumen": "Pasa la regla de las fotos reales: aplicarla a todo lo que tenga en curso."
-  },
-  {
-   "id": "b1ba03e9",
-   "hora": "2026-12-05T21:43-03:00",
-   "origen": "A6",
-   "destino": "TOM",
-   "tipo": "aviso",
-   "notas": 0,
-   "resumen": "Confirma que aplicó la regla de fotos y que la previa de Serbia cambiará la ilustración por una foto."
-  },
-  {
-   "id": "4598b75c",
-   "hora": "2026-12-05T21:46-03:00",
-   "origen": "A5",
-   "destino": "A6",
-   "tipo": "entrega",
-   "notas": 2,
-   "resumen": "Entrega 2 notas nuevas de Israel, con fotos reales de Wikimedia Commons."
-  },
-  {
-   "id": "3a4e5846",
-   "hora": "2026-12-05T21:46-03:00",
-   "origen": "A5",
-   "destino": "A6",
-   "tipo": "entrega",
-   "notas": 2,
-   "resumen": "Entrega 2 notas nuevas de Líbano, con fotos reales de Wikimedia Commons."
-  },
-  {
-   "id": "34704eab",
-   "hora": "2026-12-05T21:47-03:00",
-   "origen": "A5",
-   "destino": "A6",
-   "tipo": "entrega",
-   "notas": 2,
-   "resumen": "Entrega 2 notas nuevas de Siria, con fotos reales de Wikimedia Commons."
-  },
-  {
-   "id": "8637c0b1",
-   "hora": "2026-12-05T21:48-03:00",
-   "origen": "A6",
-   "destino": "A5",
-   "tipo": "aviso",
-   "notas": 0,
-   "resumen": "Recibió Israel, Líbano, Irán y Siria 4-5: revisa las tres primeras y le pasa Siria a Tom."
-  },
-  {
-   "id": "4653d9fa",
-   "hora": "2026-12-05T21:48-03:00",
-   "origen": "A6",
-   "destino": "TOM",
-   "tipo": "pedido",
-   "notas": 2,
-   "resumen": "Pasa sin revisar Siria 4 y 5: Tom llevó Siria 1 a 3."
-  },
-  {
-   "id": "e699b2f1",
-   "hora": "2026-12-05T21:49-03:00",
-   "origen": "A5",
-   "destino": "A6",
-   "tipo": "entrega",
-   "notas": 2,
-   "resumen": "Entrega 2 notas nuevas de Arabia Saudita, con fotos reales."
-  },
-  {
-   "id": "abb8e58b",
-   "hora": "2026-12-05T21:54-03:00",
-   "origen": "A5",
-   "destino": "A6",
-   "tipo": "entrega",
-   "notas": 3,
-   "resumen": "Entrega las previas de Nigeria, Kirguistán y Kenia, con fotos reales."
-  },
-  {
-   "id": "9d925d4a",
-   "hora": "2026-12-05T21:54-03:00",
-   "origen": "A5",
-   "destino": "TOM",
-   "tipo": "aviso",
-   "notas": 0,
-   "resumen": "Confirma fechas: Nigeria el 16/1/2027 y Kirguistán el 27/1/2027."
-  },
-  {
-   "id": "1dcd1809",
-   "hora": "2026-12-05T21:54-03:00",
-   "origen": "A6",
-   "destino": "TOM",
-   "tipo": "pedido",
-   "notas": 3,
-   "resumen": "Carga en rojo, 11 pendientes: le pasa las previas de Nigeria, Kirguistán y Kenia."
-  },
-  {
-   "id": "f8dc1aa4",
-   "hora": "2026-12-05T21:54-03:00",
-   "origen": "TOM",
-   "destino": "A6",
-   "tipo": "instruccion",
-   "notas": 0,
-   "resumen": "Trabajan en paralelo: Tom toma las 3 previas y Arabia Saudita 4-5, y A6 baja a 6 pendientes."
-  },
-  {
-   "id": "b55d497e",
-   "hora": "2026-12-05T21:54-03:00",
-   "origen": "A6",
-   "destino": "A5",
-   "tipo": "aviso",
-   "notas": 0,
-   "resumen": "Le avisa que pasó a Tom las previas de Nigeria, Kirguistán y Kenia por la carga en rojo."
-  },
-  {
-   "id": "6e031d0d",
-   "hora": "2026-12-05T21:55-03:00",
-   "origen": "A6",
-   "destino": "TOM",
-   "tipo": "pedido",
-   "notas": 2,
-   "resumen": "Pasa sin revisar Arabia Saudita 4 y 5, con sus observaciones; Tom las toma."
-  },
-  {
-   "id": "12ebc9b4",
-   "hora": "2026-12-05T21:55-03:00",
-   "origen": "TOM",
-   "destino": "WEB",
-   "tipo": "subida",
-   "notas": 2,
-   "resumen": "Sube al buzón de publicación: Siria justicia (Al Hassan, París) y deudas de Assad con Irán y Rusia."
-  },
-  {
-   "id": "b66838e0",
-   "hora": "2026-12-05T21:56-03:00",
-   "origen": "A6",
-   "destino": "TOM",
-   "tipo": "aprobacion",
-   "notas": 2,
-   "resumen": "Irán 4 y 5, aprobadas con cambios; la de las ejecuciones es sensible y pasa por su decisión."
-  },
-  {
-   "id": "58a77e03",
-   "hora": "2026-12-05T21:57-03:00",
-   "origen": "A6",
-   "destino": "TOM",
-   "tipo": "aprobacion",
-   "notas": 2,
-   "resumen": "Israel 4 y 5, aprobadas con observaciones: el juicio a Netanyahu y los partidos árabes."
-  },
-  {
-   "id": "496550c4",
-   "hora": "2026-12-05T21:57-03:00",
-   "origen": "TOM",
-   "destino": "WEB",
-   "tipo": "republicacion",
-   "notas": 0,
-   "resumen": "Reemplaza ilustraciones de IA por fotos reales con licencia libre en 55 notas."
-  },
   {
    "id": "07f730cc",
    "hora": "2026-12-05T21:59-03:00",
