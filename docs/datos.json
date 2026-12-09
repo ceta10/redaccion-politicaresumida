@@ -1,9 +1,9 @@
 {
- "generado": "2026-12-08T22:01-03:00",
+ "generado": "2026-12-09T08:02-03:00",
  "ventana_horas": 48,
  "periodo": {
-  "desde": "2026-12-07T08:01-03:00",
-  "hasta": "2026-12-07T08:01-03:00"
+  "desde": null,
+  "hasta": null
  },
  "agentes": {
   "TOM": "Tom · Editor jefe",
@@ -38,19 +38,9 @@
    "entregadas": 0,
    "aprobadas": 0,
    "devueltas": 0,
-   "subidas": 1,
-   "intercambios": 1
+   "subidas": 0,
+   "intercambios": 0
   }
  },
- "intercambios": [
-  {
-   "id": "75bb1cad",
-   "hora": "2026-12-07T08:01-03:00",
-   "origen": "TOM",
-   "destino": "WEB",
-   "tipo": "subida",
-   "notas": 1,
-   "resumen": "Sube al buzón de publicación: Subir la previa de las presidenciales de Serbia."
-  }
- ]
+ "intercambios": []
 }
